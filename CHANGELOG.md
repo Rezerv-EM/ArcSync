@@ -2,32 +2,36 @@
 
 ## 0.1.7
 
-### Обновления из приложения
+**In-app updates**
 
-- В «Настройки → О программе» появилась проверка обновлений. ArcSync ищет стабильный релиз на GitHub, показывает версию и размер, даёт открыть список изменений и отображает ход загрузки.
-- Перед запуском установщика проверяются размер и SHA‑256 из GitHub. Загрузку можно отменить. Если идёт синхронизация, установку можно повторить после её завершения. При успешной установке ArcSync открывается снова.
+- New: check for stable releases under **Settings → About**. ArcSync shows the available version and download size, links to the release notes, and displays download progress.
+- Downloads can be canceled. ArcSync checks the installer size and SHA-256 against GitHub release metadata before launching it. If save sync is active, wait for it to finish and retry. ArcSync reopens automatically after a successful update.
 
-### Главная и библиотека
+**Home and library**
 
-- Обновлена витрина. Подборки учитывают достижения, недавние игровые сессии, возвращение к играм и давно забытые игры. На витрине до десяти обложек, из неё можно открыть страницу игры. На странице игры появилась секция достижений.
-- Витрина, лента, обложки, компактные карточки и кнопки подстраиваются под окно. Перестройка сетки и наведение анимируются с учётом системных настроек Windows.
-- Обложки и компактные карточки можно перетаскивать внутри категории. Порядок запоминается.
-- Подбор графики учитывает сокращения и номера частей. Иконки, полученные из старых обложек, обновляются вместе с ними. Автопоиск отбрасывает тестовые и служебные папки.
+- Redesigned the Home showcase with up to ten covers and picks based on achievements, recent sessions, and games you are returning to or have not played in a while. Select a featured game to open its details, including the new Achievements section.
+- The showcase, cover strip, cards, and action buttons adapt as the window resizes. Layout and hover animations respect Windows animation settings.
+- Drag covers or compact cards to reorder them within a category. ArcSync remembers the order between sessions.
+- Artwork matching now recognizes abbreviations and sequel numbers. Icons generated from covers refresh when the cover changes. Game discovery skips test and utility folders.
 
-### Сохранения и запуск
+**Saves and game launch**
 
-- Состояние синхронизации опирается на проверку отдельных папок. Старые копии в облаке и повторные запросы больше не сбрасывают подтверждённый статус. Поиск учитывает подтверждённые варианты названия и исключает папки другой игры.
-- Улучшено обнаружение сохранений внутри установки. Отклонённые папки и служебные файлы исключаются из расчётов, повторное обнаружение запускается быстрее.
-- Перед запуском ArcSync проверяет файлы текущей установки. Устаревший флаг больше не переключает маршрут запуска. Вспомогательные EXE пропускаются, лицензионные игры направляются в их магазин. Исправлены ложные уведомления о гипервизоре.
+- Sync status now reflects verified save folders. Older cloud copies and duplicate sync requests no longer reset a verified status. Discovery recognizes confirmed game aliases and ignores folders that belong to another title.
+- Improved discovery of saves inside game installations. Rejected folders and utility files are excluded from save totals, and discovery retries sooner.
+- ArcSync checks the current installation before launching a game. It skips helper executables, uses the relevant store launcher for licensed copies, and avoids false hypervisor prompts caused by stale detection results.
 
-### ArcSync Cast
+**ArcSync Cast**
 
-- Android TV восстанавливает декодер при сбое и переподключается после временной потери Wi‑Fi. Улучшена доставка состояний геймпада.
-- Исправлено подключение PSP и обработка входящих запросов его сервером.
+- Android TV recovers from decoder failures and reconnects after temporary Wi-Fi interruptions. Gamepad input delivery is more reliable.
+- Fixed PSP connection and server request handling.
 
-### Установка
+---
 
-Windows 10 (19041+) или Windows 11, x64. Для перехода с 0.1.6 один раз запустите **ArcSync_Setup_0.1.7.exe** поверх текущей установки. Дальше проверка доступна из настроек. Установщик поставляется без цифровой подписи. Контрольная сумма есть в **SHA256SUMS.txt**.
+**Installation**
+
+Requires Windows 10 (build 19041+) or Windows 11, x64. If you are on 0.1.6, run **ArcSync_Setup_0.1.7.exe** once over your existing installation. Future releases can be installed from Settings.
+
+The installer is unsigned. Compare its SHA-256 against the attached **SHA256SUMS.txt**.
 
 # ArcSync 0.1.6
 
