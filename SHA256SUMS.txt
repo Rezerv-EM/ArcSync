@@ -1,1 +1,1 @@
-5e3dcab5e052378c453ed08c51d12bce682e6869f5906ca2fb9db4dfbbc64d86  ArcSync_Setup_0.1.6.exe
+5fb44fc4034f382ec0f902e4fb5f3ba64af559880f7a40c09031c4e8540dc946  ArcSync_Setup_0.1.7.exe

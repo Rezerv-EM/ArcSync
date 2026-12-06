@@ -10,13 +10,14 @@ A free Windows game launcher and save-game sync tool. One library for quick laun
 
 ![ArcSync home — installed games and quick launch](docs/assets/home.webp)
 
-## What's new in 0.1.6
+## What's new in 0.1.7
 
-- Streaming to a phone or Android TV now works with **any graphics card**: AMD, NVIDIA or Intel, with software H.264 when no hardware encoder is usable.
-- Each encoder is checked when a session starts; if HEVC cannot be encoded on this PC, the stream switches to H.264 automatically.
-- Software H.264 keeps a steady 60 fps and uses far less bandwidth on calm scenes.
+- Check, download and install updates from **Settings → About**. The download is verified before installation.
+- Drag covers to reorder games within a category. Home adapts to the window and shows an expanded showcase and achievements.
+- Improved save discovery, synchronization status, game artwork matching and launch detection.
+- Improved Android TV reconnection and PSP streaming.
 
-[Full release notes and downloads →](https://github.com/Rezerv-EM/ArcSync/releases/tag/v0.1.6)
+[Full release notes and downloads →](https://github.com/Rezerv-EM/ArcSync/releases/tag/v0.1.7)
 
 ## Features
 
