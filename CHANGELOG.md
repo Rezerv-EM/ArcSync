@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.1.8
+
+**Performance and stability**
+
+- Skip content hashing for unchanged save sets and check local file metadata before selecting saves. This avoids rereading large game archives during background sync.
+- Separate automatic library refresh from the full manual rescan. Reuse verified save roots across game aliases and space out background sync retries.
+- Move notification and log polling off the window thread.
+- Move the update check to the sidebar. Activity, Analytics and Backups load disk-backed data in the background.
+
+**Game detection and artwork**
+
+- Recognize deployed CryEngine games by their files and detect running games using the verified installation root.
+- Fix repeated artwork jobs when returning to Home. Recent failed lookups respect their retry delay.
+- Use bundled cover and banner art for recognized PlayStation game layouts when available.
+- Keep same-named save folders on the same drive in separate cloud destinations.
+
+---
+
 ## 0.1.7
 
 **In-app updates**
