@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.1.9
+
+**Стриминг с ПК на ноутбук (экспериментальная функция)**
+
+- В «Настройки → Стриминг» добавили запуск Sunshine на игровом ПК и Moonlight на ноутбуке Windows x64. Компоненты нужно скачать и распаковать отдельно по инструкции в панели.
+- Два профиля H.264 на 720p — 30 кадров/с при 4 Мбит/с и 60 при 8 Мбит/с. После сопряжения укажите IPv4 игрового ПК. Используйте доверенную сеть.
+- После игры остановите Sunshine вручную. Для геймпада может потребоваться отдельный драйвер. Задержка на старых ноутбуках пока не измерена.
+
+**PC to laptop streaming (experimental)**
+
+- Open Settings → Streaming to launch Sunshine on the gaming PC and pair Moonlight on a Windows x64 laptop. Separate downloads and manual extraction are required. The new panel is in Russian.
+- Choose H.264 at 720p30 (4 Mbps) or 720p60 (8 Mbps). Connect to Desktop using the PC's IPv4 address. Use a trusted network only.
+- Stop Sunshine manually after playing. Controller support may require a separate virtual gamepad driver. End-to-end performance on older laptops has not been measured.
+
 ## 0.1.8
 
 **Performance and stability**

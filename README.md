@@ -10,14 +10,15 @@ A free Windows game launcher and save-game sync tool. One library for quick laun
 
 ![ArcSync home — installed games and quick launch](docs/assets/home.webp)
 
-## What's new in 0.1.8
+## What's new in 0.1.9
 
-- Lower disk load during background save checks and fewer redundant library scans.
-- More responsive notifications and improved detection of running CryEngine games.
-- Reopening Home no longer restarts artwork jobs. Recognized PlayStation game folders can supply their own cover and banner.
-- Check for updates from the sidebar. Activity, Analytics and Backups now read data in the background.
+**PC to laptop streaming (experimental)**
 
-[Full release notes and downloads →](https://github.com/Rezerv-EM/ArcSync/releases/tag/v0.1.8)
+- Open Settings → Streaming to launch Sunshine on the gaming PC and pair Moonlight on a Windows x64 laptop. Separate downloads and manual extraction are required. The new panel is in Russian.
+- Choose H.264 at 720p30 (4 Mbps) or 720p60 (8 Mbps). Connect to Desktop using the PC's IPv4 address. Use a trusted network only.
+- Stop Sunshine manually after playing. Controller support may require a separate virtual gamepad driver. End-to-end performance on older laptops has not been measured.
+
+[Full release notes and downloads →](https://github.com/Rezerv-EM/ArcSync/releases/tag/v0.1.9)
 
 ## Features
 
