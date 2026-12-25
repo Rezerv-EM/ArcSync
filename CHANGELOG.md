@@ -1,18 +1,18 @@
 # Changelog
 
-## 0.1.9
+## 0.1.10
 
-**Стриминг с ПК на ноутбук (экспериментальная функция)**
+**ArcSync Cast для Windows x64 · экспериментальный режим**
 
-- В «Настройки → Стриминг» добавили запуск Sunshine на игровом ПК и Moonlight на ноутбуке Windows x64. Компоненты нужно скачать и распаковать отдельно по инструкции в панели.
-- Два профиля H.264 на 720p — 30 кадров/с при 4 Мбит/с и 60 при 8 Мбит/с. После сопряжения укажите IPv4 игрового ПК. Используйте доверенную сеть.
-- После игры остановите Sunshine вручную. Для геймпада может потребоваться отдельный драйвер. Задержка на старых ноутбуках пока не измерена.
+- Установите ArcSync на оба компьютера. В «Настройки → Стриминг» на игровом ПК нажмите «Передавать экран ПК». На ноутбуке введите локальный IPv4 и одноразовый ключ в течение трёх минут. Ключ даёт полный доступ к рабочему столу. Используйте доверенную частную сеть (TCP 47983).
+- H.264, 720p при 30 или 60 кадрах/с, стереозвук, клавиатура и мышь. F8 переключает мышь между рабочим столом и игрой, F12 закрывает сеанс.
+- Ограничения. Программный декодер, один основной экран. Для XInput на ПК может потребоваться драйвер ViGEmBus. Задержка на старых ноутбуках и совместимость с играми пока не проверены.
 
-**PC to laptop streaming (experimental)**
+**ArcSync Cast for Windows x64 (experimental)**
 
-- Open Settings → Streaming to launch Sunshine on the gaming PC and pair Moonlight on a Windows x64 laptop. Separate downloads and manual extraction are required. The new panel is in Russian.
-- Choose H.264 at 720p30 (4 Mbps) or 720p60 (8 Mbps). Connect to Desktop using the PC's IPv4 address. Use a trusted network only.
-- Stop Sunshine manually after playing. Controller support may require a separate virtual gamepad driver. End-to-end performance on older laptops has not been measured.
+- Replaced external streaming launchers with a bundled Windows sender and receiver. Install ArcSync on both PCs. In Settings → Streaming, start sharing on the gaming PC. Enter its LAN IPv4 and one-time key on the laptop within three minutes. The key grants desktop control. Use a trusted private network (TCP 47983).
+- H.264 at 720p30 or 720p60, stereo audio, keyboard and mouse. F8 toggles relative mouse mode. F12 exits.
+- Known limitations include software decoding, one primary display and a Russian control panel. XInput may require ViGEmBus on the host. Game compatibility and latency on older laptops have not been verified.
 
 ## 0.1.8
 

@@ -10,15 +10,15 @@ A free Windows game launcher and save-game sync tool. One library for quick laun
 
 ![ArcSync home — installed games and quick launch](docs/assets/home.webp)
 
-## What's new in 0.1.9
+## What's new in 0.1.10
 
-**PC to laptop streaming (experimental)**
+**ArcSync Cast for Windows x64 (experimental)**
 
-- Open Settings → Streaming to launch Sunshine on the gaming PC and pair Moonlight on a Windows x64 laptop. Separate downloads and manual extraction are required. The new panel is in Russian.
-- Choose H.264 at 720p30 (4 Mbps) or 720p60 (8 Mbps). Connect to Desktop using the PC's IPv4 address. Use a trusted network only.
-- Stop Sunshine manually after playing. Controller support may require a separate virtual gamepad driver. End-to-end performance on older laptops has not been measured.
+- Replaced external streaming launchers with a bundled Windows sender and receiver. Install ArcSync on both PCs. In Settings → Streaming, start sharing on the gaming PC. Enter its LAN IPv4 and one-time key on the laptop within three minutes. The key grants desktop control. Use a trusted private network (TCP 47983).
+- H.264 at 720p30 or 720p60, stereo audio, keyboard and mouse. F8 toggles relative mouse mode. F12 exits.
+- Known limitations include software decoding, one primary display and a Russian control panel. XInput may require ViGEmBus on the host. Game compatibility and latency on older laptops have not been verified.
 
-[Full release notes and downloads →](https://github.com/Rezerv-EM/ArcSync/releases/tag/v0.1.9)
+[Full release notes and downloads →](https://github.com/Rezerv-EM/ArcSync/releases/tag/v0.1.10)
 
 ## Features
 
