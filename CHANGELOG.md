@@ -1,18 +1,43 @@
 # Changelog
 
-## 0.1.10
+## 0.1.9
 
-**ArcSync Cast для Windows x64 · экспериментальный режим**
+**Streaming and desktop control**
 
-- Установите ArcSync на оба компьютера. В «Настройки → Стриминг» на игровом ПК нажмите «Передавать экран ПК». На ноутбуке введите локальный IPv4 и одноразовый ключ в течение трёх минут. Ключ даёт полный доступ к рабочему столу. Используйте доверенную частную сеть (TCP 47983).
-- H.264, 720p при 30 или 60 кадрах/с, стереозвук, клавиатура и мышь. F8 переключает мышь между рабочим столом и игрой, F12 закрывает сеанс.
-- Ограничения. Программный декодер, один основной экран. Для XInput на ПК может потребоваться драйвер ViGEmBus. Задержка на старых ноутбуках и совместимость с играми пока не проверены.
+**ArcSync Cast for Windows (experimental)**
 
-**ArcSync Cast for Windows x64 (experimental)**
+- Built-in Windows-to-Windows streaming: start sharing on the gaming PC in **Settings → Streaming**. On the second PC, open the invitation from the shared ArcSync cloud folder, compare the matching code on both computers and connect. Previously paired PCs reconnect automatically over the local network or the encrypted iroh relay.
+- H.264 at 720p30 or 720p60, stereo audio, keyboard and mouse. F8 toggles mouse capture, F12 ends the session.
+- The bundled Android app now controls the desktop: taps land where you touch, long-press starts a drag, two fingers scroll, and the cursor is drawn at its real position. Added on-screen keys and shortcuts (Del, Enter, Tab, arrows, Ctrl+A/C/V, Win+D, Alt+F4, F1–F12) and a gamepad-as-mouse mode in desktop sessions.
+- Cloud pairing and internet streaming are still experimental: they were not confirmed between two different cities. Latency on older laptops and game compatibility have not been verified. XInput on the host may require ViGEmBus.
 
-- Replaced external streaming launchers with a bundled Windows sender and receiver. Install ArcSync on both PCs. In Settings → Streaming, start sharing on the gaming PC. Enter its LAN IPv4 and one-time key on the laptop within three minutes. The key grants desktop control. Use a trusted private network (TCP 47983).
-- H.264 at 720p30 or 720p60, stereo audio, keyboard and mouse. F8 toggles relative mouse mode. F12 exits.
-- Known limitations include software decoding, one primary display and a Russian control panel. XInput may require ViGEmBus on the host. Game compatibility and latency on older laptops have not been verified.
+**Settings**
+
+- New section navigator (General, Sync, Storage, Appearance, Streaming, Remote access, Support) with cards, switches and collapsible groups instead of one long form. The navigation collapses to icons on narrow windows, and theme selection uses preview buttons.
+- The Remote access page (Tailscale) is a PC-side preview so far; phone and TV clients do not use the tunnel yet.
+
+**Library and game detection**
+
+- Recognize more games from their files: Paradox/Clausewitz titles from the launcher manifest and game data, modular builds such as Civilization VII from their module manifests, and Windows GDK packages from `MicrosoftGame.config`. Metadata reads are capped, and manifests that point outside the installation are rejected.
+- **Delete game** in the card menu: ArcSync uses Steam or the discovered uninstaller, deletes directly only for a verified standalone installation, re-checks the plan and blocks shared, system and related folders.
+- Removing a game takes effect immediately: the presence cache is reset, Home and Library refresh, and a rescan runs. Reinstalling the game brings it back without waiting.
+- Library loads in the background; Home and Library keep their layout during page changes; Home restores its cached snapshot from the tray and refreshes real data in the background. Opening pages and returning from the tray no longer use entrance animations.
+
+**Saves and sync**
+
+- Fixed save-folder ownership: a `Saved` folder of another product no longer pulls that product's saves into the wrong game's map, protection status or cloud sets. Known product names, aliases and merged folder names are checked in discovery, protection status, the cloud index and restore.
+- Save auto-selection: a root named `Saves` keeps its name in relative paths, so large manual saves are no longer quarantined; console saves without a name (`DATA` with INDEX/NAME/sce_sys markers) are recognized. Multi-root status uses current root records, and old rejected records without confirmed cloud files no longer affect the status.
+
+**Playtime**
+
+- Playtime is counted once per game: cards, the showcase, game charts and Analytics use one projection over confirmed name aliases. Legacy totals without sessions take the maximum counter and the maximum per day instead of adding duplicates; new intervals go to the canonical game only when it is in the foreground in both neighbouring samples.
+- Optional per-game corrections (`runtime/playtime_corrections.json`) adjust inflated legacy totals by adding later growth to a chosen estimate. Raw counters, daily history and saves are kept; all screens use one time format.
+
+**Interface and artwork**
+
+- The navigation rail measures its labels, so "Backups" and "Check for updates" are no longer clipped.
+- Background artwork refresh requests only missing covers and banners, without the global progress bar or overlays on ready cards. Failed lookups remember their attempt count between restarts and respect the real retry pause; manual refresh is still available.
+- Images are evicted from the cache instead of clearing it completely; duplicate `SizeChanged` subscriptions are gone; the banner appears after it has been decoded.
 
 ## 0.1.8
 
